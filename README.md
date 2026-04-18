@@ -5,13 +5,15 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Guilherme Luiz Santos Chebile
+- Matricula: 1640302
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
-
+![Print imagem1](/images/imagem3.png)
+![Print imagem2](/images/imagem1.png)
+![Print imagem3](/images/imagem2.png)
+![Print responsividade](/images/imagem-responsiva.png)
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
